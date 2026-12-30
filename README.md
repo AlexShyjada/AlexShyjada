@@ -23,6 +23,18 @@ In six years of UI/UX, I've worked on iGaming platforms for public institutions,
       <br>Website for an online tech event. People filter talks by topic and save them to build their own schedule. Illustration by Danverdura.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.behance.net/gallery/260705319/Alfa-Consultoria-Juridica-Legal-Services-Website"><img src="assets/alfa.jpg" width="100%" alt="Alfa Consultoria Jurídica website on a tablet and a phone, over legal documents"></a>
+      <br><b><a href="https://www.behance.net/gallery/260705319/Alfa-Consultoria-Juridica-Legal-Services-Website">Alfa Consultoria Jurídica</a></b>
+      <br>Website for a student-run law consultancy. Clients can follow the status of their requests online.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.behance.net/gallery/260689637/Rafa-Andrade-Political-Campaign-Website"><img src="assets/rafa-andrade.jpg" width="100%" alt="Rafa Andrade campaign website on a laptop, in black and yellow"></a>
+      <br><b><a href="https://www.behance.net/gallery/260689637/Rafa-Andrade-Political-Campaign-Website">Rafa Andrade</a></b>
+      <br>Website for a 2026 state representative campaign in Bahia. Proposals are in view before any scrolling.
+    </td>
+  </tr>
 </table>
 
 ## How I work
